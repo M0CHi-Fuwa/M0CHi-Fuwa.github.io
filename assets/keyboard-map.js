@@ -28,6 +28,7 @@
   );
 
   const buttons = [];
+  const hoverLabels = { silver: 'G銀Pro 3.0', white: 'G白Pro 3.0', yellow: 'G黃Pro 3.0', marble: '大理石軸' };
   for (const row of rows) {
     let x = row.x;
     for (const [name, legend, width = 1, gap = 0, height = 1] of row.keys) {
@@ -81,19 +82,17 @@
     selected.forEach((key) => { key.dataset.axis = axis; });
   };
 
-  // Most keys keep the factory Marble switches. Only the user's listed keys
-  // are assigned Graywood V4 or Maorbeng Purple.
+  // Most keys keep factory Marble switches; apply the three G Pro 3.0 groups.
   buttons.forEach((key) => { key.dataset.axis = 'marble'; });
-  ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P', '[', ']', 'A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', ';', "'", 'Z', 'X', 'C', 'V', 'B', 'N', 'M', ','].forEach((keyName) => assign(keyName, 'purple'));
-  assign('/', 'purple', 0); // Main keyboard slash; leave numpad division Marble.
-  assign('.', 'purple', 0); // Main keyboard period; leave numpad decimal Marble.
-  assign('Shift', 'graywood', 0); // Left Shift
-  // Caps Lock stays on the factory Marble switch.
-  assign('Space', 'graywood');
-  assign('Backspace', 'graywood');
-  assign('Enter', 'graywood', 0); // Main typing-area Enter; numpad Enter stays Marble.
-  assign('Ctrl', 'purple', 0); // Left Ctrl
-  ['F1', 'F2', 'F3', 'F4', 'F9', 'F10', 'F11', 'F12'].forEach((keyName) => assign(keyName, 'ice'));
+  Array.from({length: 12}, (_, index) => `F${index + 1}`).forEach((keyName) => assign(keyName, 'yellow'));
+  assign('Shift', 'yellow', 1); // Right Shift
+  assign('Enter', 'yellow', 0); // Main typing-area Enter
+  assign('Caps', 'yellow');
+  ['Win', 'Alt', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
+  assign('Ctrl', 'yellow', 1); // Right Ctrl
+  ['Tab', 'Space', 'Backspace'].forEach((keyName) => assign(keyName, 'silver'));
+  assign('Shift', 'white', 0); // Left Shift
+  assign('Ctrl', 'white', 0); // Left Ctrl
 
   function placeTooltip(x, y) {
     tooltip.classList.add('is-visible');
@@ -110,7 +109,7 @@
     document.querySelectorAll('[data-axis-card]').forEach((card) => {
       card.classList.toggle('is-active', card.dataset.axisCard === axis);
     });
-    tooltip.textContent = switchCards.get(axis) || '尚未標示軸體';
+    tooltip.textContent = hoverLabels[axis] || switchCards.get(axis) || '尚未標示軸體';
     tooltip.style.setProperty('--tip-accent', getComputedStyle(key).getPropertyValue('--keycap').trim() || '#8cf0c2');
     placeTooltip(x, y);
   }
@@ -122,7 +121,7 @@
   }
 
   buttons.forEach((key) => {
-    const axisName = switchCards.get(key.dataset.axis) || '尚未標示軸體';
+    const axisName = hoverLabels[key.dataset.axis] || switchCards.get(key.dataset.axis) || '尚未標示軸體';
     key.setAttribute('aria-label', `${key.dataset.key} 鍵，${axisName}`);
     key.addEventListener('mouseenter', (event) => showKey(key, event.clientX, event.clientY));
     key.addEventListener('mousemove', (event) => showKey(key, event.clientX, event.clientY));

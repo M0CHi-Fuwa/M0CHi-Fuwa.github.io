@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07110f">
-<meta name="description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤、白神燈程序版鍵帽與四種軸體手感紀錄。">
+<meta name="description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤原廠鍵帽與四種軸體配置紀錄。">
 <title>鍵盤軸體｜牛奶麻糬</title>
 <link rel="icon" type="image/png" sizes="512x512" href="../images/icon.png">
 <link rel="apple-touch-icon" href="../images/icon.png">
@@ -21,7 +21,7 @@
 .keyboard-face{position:relative;width:var(--face-width);height:var(--face-height)}
 .key{position:absolute;left:var(--left);top:var(--top);width:var(--width);height:var(--unit);min-width:0;padding:4px;border:1px solid #d4c3b0;border-radius:6px;background:#fffdf9;box-shadow:0 3px 0 #c9b9a7;color:#69594c;font:700 clamp(8px,.75vw,11px)/1 ui-monospace,monospace;display:flex;flex-direction:column;align-items:center;justify-content:center;white-space:nowrap;cursor:pointer;transition:transform .15s,filter .15s,box-shadow .15s}
 .key:hover,.key:focus-visible,.key.is-active{transform:translateY(-3px);filter:brightness(1.16);box-shadow:0 5px 0 #c9b9a7,0 0 14px #9181a766;outline:none;z-index:3}
-.key[data-axis="ice"]{--keycap:#83DFF2}.key[data-axis="graywood"]{--keycap:#778582;--key-text:#f4f8f5}.key[data-axis="purple"]{--keycap:#C5A0F5}.key[data-axis="marble"]{--keycap:#F2EBDD}
+.key[data-axis="yellow"]{--keycap:#E5BD45}.key[data-axis="silver"]{--keycap:#B9C6D3}.key[data-axis="white"]{--keycap:#F2F0E8}.key[data-axis="marble"]{--keycap:#D9CEC0}
 .key[data-axis]{background:var(--keycap);border-color:color-mix(in srgb,var(--keycap),#fff 20%);color:var(--key-text,#122019)}
 .key-main-legend{font-size:1em}.key-sub-legend{font-size:.7em;opacity:.78;margin-top:3px}
 .board-controls{position:absolute;left:var(--controls-left);top:0;width:var(--controls-width);height:var(--unit);display:flex;align-items:center;justify-content:space-around;padding:4px 6px;border:1px solid #473e3a;border-radius:7px;background:#302c2b;color:#f1e7dc}
@@ -39,8 +39,6 @@
 .switch-index{font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:0;color:#a89785}
 .switch-card h3{margin:0 0 8px;font-size:20px;line-height:1.35;letter-spacing:-.02em}
 .switch-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
-.switch-card .feel{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.switch-card .feel span{padding:4px 9px;border-radius:99px;background:#f2eadf;color:#716358;border:1px solid var(--line);font-size:10px;line-height:1.5}
 .keyboard-note{display:flex;gap:13px;align-items:flex-start;margin-top:17px;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:#f2eadf;color:#716358;font-size:12px;line-height:1.75}
 .keyboard-note b{flex:none;color:var(--game);font-size:15px;line-height:1.4}
 .keycap-profile{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:24px;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#f3f0ed,#fffdf9 65%);margin-bottom:32px}
@@ -54,14 +52,14 @@
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="鍵盤軸體｜牛奶麻糬">
-<meta property="og:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤、白神燈程序版鍵帽與四種軸體手感紀錄。">
+<meta property="og:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤原廠鍵帽與四種軸體配置紀錄。">
 <meta property="og:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="牛奶麻糬個人網站首頁，包含美食、機車與遊戲分類">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="鍵盤軸體｜牛奶麻糬">
-<meta name="twitter:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤、白神燈程序版鍵帽與四種軸體手感紀錄。">
+<meta name="twitter:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤原廠鍵帽與四種軸體配置紀錄。">
 <meta name="twitter:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 </head>
 <body>
@@ -88,36 +86,20 @@
     <div class="keyboard-copy"><div class="page-label">LOGITECH ALTO KEYS K98M · SWITCH NOTES</div><h2>同一把鍵盤，<br>四種手感風景。</h2><p>依照目前的改裝配置標示每顆按鍵；移到鍵盤上即可查看目前使用的軸體。</p></div>
     <div class="keyboard-art"><div class="keyboard-workbench"><div class="keyboard-device" aria-label="Logitech Alto Keys K98M 98 鍵配列互動示意"><div class="keyboard-face" aria-label="Logitech Alto Keys K98M 互動鍵盤配置"></div></div></div></div><div class="key-hover-label" role="status" aria-live="polite"></div>
   </section>
-  <section aria-labelledby="keycap-title">
-    <div class="section-head"><div><div class="eyebrow">KEYCAP SET · WHITE GOD LAMP</div><h3 id="keycap-title">鍵帽介紹</h3></div><p>白神燈程序版</p></div>
-    <article class="keycap-profile">
-      <div class="keycap-story"><div class="eyebrow">WHITE GOD LAMP · PROGRAM EDITION</div><h4>Magic Lamp</h4><p>以復古介面風格為主題，鍵帽上點綴了 Windows98 時期經典配色，為 K98m 添上一點懷舊感。</p></div>
-      <dl class="keycap-specs" aria-label="鍵帽資訊">
-        <div class="keycap-spec"><dt>Maker</dt><dd>Mintcaps（薄荷糖外設）</dd></div>
-        <div class="keycap-spec"><dt>Edition</dt><dd>程序版</dd></div>
-        <div class="keycap-spec"><dt>Profile</dt><dd>Cherry</dd></div>
-        <div class="keycap-spec"><dt>Material</dt><dd>PBT + PC</dd></div>
-      </dl>
-    </article>
+  <section class="content-panel" aria-labelledby="pairing-title">
+    <div class="eyebrow">MY SWITCH SETUP</div>
+    <h3 id="pairing-title">為什麼這樣搭配</h3>
+    <p>大鍵原本的聲音比較零碎，因此換上黃軸及銀軸，讓敲擊聲聽起來更集中。部分鍵帽正刻文字較多，但原廠軸只能照亮上半部，所以改用透明上蓋的軸體，也讓燈光能更完整地透出。</p>
+    <p>軸體則依照按鍵的使用方式來選擇：F1～F12 多半是單獨按下，Enter、Caps Lock 和底排按鍵的使用頻率也相對較低，因此使用需要較大力道的黃軸，降低誤觸的機會。Tab、空白鍵和 Backspace 雖然也是大鍵，卻更常需要連續點按或快速觸發，遊戲時也會用到，所以改用反應較快的銀軸。左 Shift 和左 Ctrl 常由小拇指按壓，換成較省力的白軸，按起來輕鬆一些。</p>
   </section>
-  <section aria-labelledby="switches-title"><div class="section-head"><div><div class="eyebrow">FOUR SWITCHES, FOUR IMPRESSIONS</div><h3 id="switches-title">軸體手感筆記</h3></div><p>留下使用時最直接的感受。</p></div>
+  <section aria-labelledby="switches-title"><div class="section-head"><div><div class="eyebrow">FOUR SWITCHES, FOUR IMPRESSIONS</div><h3 id="switches-title">軸體介紹</h3></div><p>四種軸體，各司其位。</p></div>
     <div class="switch-grid">
-      <article class="switch-card" data-axis-card="purple" style="--switch-color:#C5A0F5"><div class="switch-maker"><span>Maorbeng</span><span class="switch-index">01</span></div><h3>妹紫軸</h3><p><strong>貓爾本 妹紫軸</strong> 手感輕柔滑順，手感及聲音俱佳，但導光設計就算加了導光柱也不太亮。</p><div class="feel"><span>輕柔</span><span>滑順</span><span>聲優軸</span></div></article>
-      <article class="switch-card" data-axis-card="graywood" style="--switch-color:#778582"><div class="switch-maker"><span>LEOBOG</span><span class="switch-index">02</span></div><h3>灰木軸 V4</h3><p><strong>LEOBOG 灰木軸 v4</strong> 手感線性滑順，聲音較散，但導光柱效果不錯。</p><div class="feel"><span>線性</span><span>輕柔</span><span>燈效好</span></div></article>
-	  <article class="switch-card" data-axis-card="ice" style="--switch-color:#83DFF2"><div class="switch-maker"><span>OUTEMU</span><span class="switch-index">03</span></div><h3>冰雪軸 V3 Pro</h3><p><strong>高特 冰雪軸 v3pro</strong> 由於全透燈光效果極好，手感除了靜音軸躲不掉的觸底肉感外，算是中規中矩。</p><div class="feel"><span>靜音</span><span>全透明</span><span>燈效好</span></div></article>
-	  <article class="switch-card" data-axis-card="marble" style="--switch-color:#F2EBDD"><div class="switch-maker"><span>Logitech</span><span class="switch-index">04</span></div><h3>大理石軸</h3><p><strong>羅技 大理石軸</strong> 其實各方面都不錯，回彈迅速，相較於另外兩個改裝軸體潤滑程度較差。</p><div class="feel"><span>原廠</span><span>羅技</span></div></article>
+      <article class="switch-card" data-axis-card="silver" style="--switch-color:#B9C6D3"><div class="switch-maker"><span>Gateron</span><span class="switch-index">01</span></div><h3>G銀Pro 3.0</h3><p><strong>佳達隆 G 銀 Pro 3.0</strong> 是一款主打<strong>快速觸發</strong>與<strong>滑順手感</strong>的線性機械鍵盤軸體，具有 <strong>1.2±0.3mm 短觸發行程</strong>、<strong>45g 觸發力道</strong>與 <strong>50g 觸底力道</strong>（搭配 22mm 雙段彈簧），並採用強化針腳與聚光導光設計。</p></article>
+      <article class="switch-card" data-axis-card="white" style="--switch-color:#E7E2D5"><div class="switch-maker"><span>Gateron</span><span class="switch-index">02</span></div><h3>G白Pro 3.0</h3><p><strong>佳達隆 G 白 Pro 3.0（拾光白）</strong> 是一款主打<strong>極致輕盈</strong>與<strong>省力滑順</strong>的線性機械鍵盤軸體，具有 <strong>2.0±0.6mm 標準觸發行程</strong>、<strong>38g 輕量化觸發力道</strong>與 <strong>45g 觸底力道</strong>（搭配 20mm 雙段彈簧），並採用強化針腳與聚光導光設計。</p></article>
+      <article class="switch-card" data-axis-card="yellow" style="--switch-color:#E5BD45"><div class="switch-maker"><span>Gateron</span><span class="switch-index">03</span></div><h3>G黃Pro 3.0</h3><p><strong>佳達隆 G 黃 Pro 3.0</strong> 是一款主打<strong>紮實穩定</strong>與<strong>均衡滑順</strong>的線性機械鍵盤軸體，具有 <strong>2.0±0.6mm 標準觸發行程</strong>、<strong>50g 觸發力道</strong>與 <strong>67g 觸底力道</strong>（搭配 15.4mm 單段彈簧），並採用強化針腳與聚光導光設計。</p></article>
+      <article class="switch-card" data-axis-card="marble" style="--switch-color:#D9CEC0"><div class="switch-maker"><span>Logitech</span><span class="switch-index">04</span></div><h3>大理石軸</h3><p><strong>羅技 大理石軸</strong> 據說是凱華代工，滑順度與客製化軸相比稍差，但軸心穩定度不錯，以量產鍵盤來說算是水準不錯的軸體。雖然沒有導光柱，但由於灰白色搭配加上大開口，導光效果不算差。</p></article>
       
     </div>
-	<div class="keyboard-note">
-	<b aria-hidden="true">✦</b>
-	<span>
-	配置詳細敘述：<br>
-    大部分按鍵沿用羅技原廠大理石軸。<br>
-	字母區 Q至]、 A至'、 Z至/ 使用妹紫軸，維持我偏好的文字輸入手感，左下 Ctrl 使用妹紫軸，減輕小指壓力。<br>
-    Backspace、文字區 Enter、左 Shift 與空白鍵使用灰木軸 V4，大鍵也可以解決灰木聲音較散的問題。<br>
-    F1–F4 與 F9–F12 使用冰雪軸搭配原廠鍵帽，既提示組合快捷鍵功能，亦可提升原廠鍵帽背光均勻度。
-  </span>
-</div>
   </section>
   <footer class="footer"><span>© 牛奶麻糬</span><span>Made with a little warmth ♡</span></footer>
 </main></div>
