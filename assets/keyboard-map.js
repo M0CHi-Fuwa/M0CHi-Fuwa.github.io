@@ -90,7 +90,8 @@
   assign('Caps', 'yellow');
   ['Win', 'Alt', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
   assign('Ctrl', 'yellow', 1); // Right Ctrl
-  ['Tab', 'Space', 'Backspace'].forEach((keyName) => assign(keyName, 'silver'));
+  ['Tab', 'Space'].forEach((keyName) => assign(keyName, 'silver'));
+  assign('Backspace', 'white');
   assign('Shift', 'white', 0); // Left Shift
   assign('Ctrl', 'white', 0); // Left Ctrl
 
