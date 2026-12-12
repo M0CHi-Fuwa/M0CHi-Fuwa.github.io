@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07110f">
-<meta name="description" content="牛奶麻糬的 Logitech Alto Keys K98M 換鍵帽版本與四種軸體配置紀錄。">
-<title>鍵盤鍵帽與軸體｜牛奶麻糬</title>
+<meta name="description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
+<title>Logitech G316 X 75 鍵盤｜牛奶麻糬</title>
 <link rel="icon" type="image/png" sizes="512x512" href="../images/icon.png">
 <link rel="apple-touch-icon" href="../images/icon.png">
 <link rel="stylesheet" href="../assets/style.css">
@@ -15,9 +15,9 @@
 .keyboard-copy{max-width:760px;margin-bottom:24px}
 .keyboard-copy h2{font-size:clamp(38px,5vw,64px);line-height:1.1;letter-spacing:-.045em;margin:8px 0 14px}
 .keyboard-copy p{max-width:620px;color:var(--muted);margin:0}
-.keyboard-workbench{display:block;width:max-content;max-width:none;margin:auto}
-.keyboard-art{position:relative;padding:clamp(14px,2.8vw,28px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#f1e8db,#fffdf9);box-shadow:0 12px 32px rgba(61,43,28,.08);overflow-x:auto}
-.keyboard-device{width:var(--device-width);padding:14px;border:1px solid #d8c9b7;border-radius:12px;background:linear-gradient(150deg,#e9dfd2,#f8f5ef 72%);box-shadow:0 12px 24px rgba(61,43,28,.16),inset 0 1px #ffffffaa}
+.keyboard-workbench{display:block;width:var(--device-width);max-width:100%;margin:auto}
+.keyboard-art{position:relative;width:max-content;max-width:100%;box-sizing:border-box;margin-inline:auto;padding:clamp(14px,2.8vw,28px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#f1e8db,#fffdf9);box-shadow:0 12px 32px rgba(61,43,28,.08);overflow-x:auto}
+.keyboard-device{box-sizing:border-box;width:var(--device-width);padding:14px;border:1px solid #d8c9b7;border-radius:12px;background:linear-gradient(150deg,#e9dfd2,#f8f5ef 72%);box-shadow:0 12px 24px rgba(61,43,28,.16),inset 0 1px #ffffffaa}
 .keyboard-face{position:relative;width:var(--face-width);height:var(--face-height)}
 .key{position:absolute;left:var(--left);top:var(--top);width:var(--width);height:var(--unit);min-width:0;padding:4px;border:1px solid #d4c3b0;border-radius:6px;background:#fffdf9;box-shadow:0 3px 0 #c9b9a7;color:#69594c;font:700 clamp(8px,.75vw,11px)/1 ui-monospace,monospace;display:flex;flex-direction:column;align-items:center;justify-content:center;white-space:nowrap;cursor:pointer;transition:transform .15s,filter .15s,box-shadow .15s}
 .key:hover,.key:focus-visible,.key.is-active{transform:translateY(-3px);filter:brightness(1.16);box-shadow:0 5px 0 #c9b9a7,0 0 14px #9181a766;outline:none;z-index:3}
@@ -40,8 +40,6 @@ section[aria-labelledby="switches-title"]{margin-bottom:32px}
 .switch-index{font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:0;color:#a89785}
 .switch-card h3{margin:0 0 8px;font-size:20px;line-height:1.35;letter-spacing:-.02em}
 .switch-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
-.keyboard-note{display:flex;gap:13px;align-items:flex-start;margin-top:17px;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:#f2eadf;color:#716358;font-size:12px;line-height:1.75}
-.keyboard-note b{flex:none;color:var(--game);font-size:15px;line-height:1.4}
 .keycap-profile{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:24px;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#f3f0ed,#fffdf9 65%);margin-bottom:32px}
 .keycap-story .eyebrow{margin-bottom:9px}.keycap-story h4{margin:0 0 10px;font-size:25px;letter-spacing:-.03em}.keycap-story p{max-width:620px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}
 .keycap-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0}
@@ -53,15 +51,15 @@ section[aria-labelledby="switches-title"]{margin-bottom:32px}
 @media(prefers-reduced-motion:reduce){.key{transition:none}}
 </style>
 <meta property="og:type" content="website">
-<meta property="og:title" content="鍵盤鍵帽與軸體｜牛奶麻糬">
-<meta property="og:description" content="牛奶麻糬的 Logitech Alto Keys K98M 換鍵帽版本與四種軸體配置紀錄。">
+<meta property="og:title" content="Logitech G316 X 75 鍵盤｜牛奶麻糬">
+<meta property="og:description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
 <meta property="og:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="牛奶麻糬個人網站首頁，包含美食、機車與遊戲分類">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="鍵盤鍵帽與軸體｜牛奶麻糬">
-<meta name="twitter:description" content="牛奶麻糬的 Logitech Alto Keys K98M 換鍵帽版本與四種軸體配置紀錄。">
+<meta name="twitter:title" content="Logitech G316 X 75 鍵盤｜牛奶麻糬">
+<meta name="twitter:description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
 <meta name="twitter:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 </head>
 <body>
@@ -82,19 +80,19 @@ section[aria-labelledby="switches-title"]{margin-bottom:32px}
   <div class="sidebar-note"><span>Good Food</span><span>Good Ride</span><span>Good Game　♡</span></div>
 </aside>
 <main class="main">
-  <nav class="breadcrumb" aria-label="目前位置"><a href="games.html">遊戲與配備</a><span aria-hidden="true">›</span><span aria-current="page">鍵盤鍵帽與軸體</span></nav>
+  <nav class="breadcrumb" aria-label="目前位置"><a href="games.html">遊戲與配備</a><span aria-hidden="true">›</span><span aria-current="page">鍵盤軸體</span></nav>
   <div class="topline"><span class="eyebrow">MILK MOCHI'S LITTLE WORLD</span><span class="top-tag">KEYBOARD NOTES</span></div>
   <section class="keyboard-intro">
-    <div class="keyboard-copy"><div class="page-label">LOGITECH ALTO KEYS K98M · KEYCAP UPDATE</div><h2>同一把鍵盤，<br>四種手感風景。</h2><p>依照目前的改裝配置標示每顆按鍵；移到鍵盤上即可查看目前使用的軸體。</p></div>
-    <div class="keyboard-art"><div class="keyboard-workbench"><div class="keyboard-device" aria-label="Logitech Alto Keys K98M 98 鍵配列互動示意"><div class="keyboard-face" aria-label="Logitech Alto Keys K98M 互動鍵盤配置"></div></div></div></div><div class="key-hover-label" role="status" aria-live="polite"></div>
+    <div class="keyboard-copy"><div class="page-label">LOGITECH G316 X 75 · SWITCH NOTES</div><h2>同一把鍵盤，<br>四種手感風景。</h2><p>依照目前的改裝配置標示每顆按鍵；移到鍵盤上即可查看目前使用的軸體。</p></div>
+    <div class="keyboard-art"><div class="keyboard-workbench"><div class="keyboard-device" aria-label="Logitech G316 X 75 75% 配列互動示意"><div class="keyboard-face" aria-label="Logitech G316 X 75 互動鍵盤配置"><div class="board-controls" aria-label="點陣 LED 顯示器與控制旋鈕"><div class="matrix-screen"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="control-icons"><span>VOL</span><span>LED</span></div><div class="knob"></div></div></div></div></div></div><div class="key-hover-label" role="status" aria-live="polite"></div>
   </section>
   <section class="keycap-profile" aria-labelledby="keycap-title">
-    <div class="keycap-story"><div class="eyebrow">KEYCAP NOTES</div><h4 id="keycap-title">GMK Soyamilk</h4><p><strong>GMK Soyamilk</strong> 是由設計師 STUDIOBLB 操刀、德國原廠 GMK 製作的客製化機械鍵盤鍵帽，靈感源自懷舊亞洲鋁箔包豆奶飲品，採經典 Cherry 原廠高度與 1.5mm 厚雙色注塑 ABS 材質。白藍主色搭配復古豆奶包裝元素，是客製化鍵盤圈相當有代表性的經典主題鍵帽。</p><p><a href="https://cannonkeys.com/products/gmk-soyamilk" target="_blank" rel="noopener noreferrer">查看 GMK Soyamilk 商品資訊 ↗</a></p></div>
+    <div class="keycap-story"><div class="eyebrow">KEYCAP NOTES</div><h4 id="keycap-title">白神燈程序版</h4><p><strong>Mintcaps 白神燈程序版</strong> 鍵帽上帶有 Win98 圖案，採 Cherry 高度與 PBT+PC 材質，為鍵盤增添復古又帶點數位感的視覺風格。</p></div>
     <dl class="keycap-specs">
-      <div class="keycap-spec"><dt>設計師</dt><dd>STUDIOBLB</dd></div>
-      <div class="keycap-spec"><dt>製作</dt><dd>德國原廠 GMK</dd></div>
-      <div class="keycap-spec"><dt>高度</dt><dd>Cherry 原廠高度</dd></div>
-      <div class="keycap-spec"><dt>材質</dt><dd>1.5mm 雙色注塑 ABS</dd></div>
+      <div class="keycap-spec"><dt>品牌</dt><dd>Mintcaps</dd></div>
+      <div class="keycap-spec"><dt>版本</dt><dd>程序版・Win98 圖案</dd></div>
+      <div class="keycap-spec"><dt>高度</dt><dd>Cherry 高度</dd></div>
+      <div class="keycap-spec"><dt>材質</dt><dd>PBT+PC</dd></div>
     </dl>
   </section>
   <section aria-labelledby="switches-title"><div class="section-head"><div><div class="eyebrow">FOUR SWITCHES, FOUR IMPRESSIONS</div><h3 id="switches-title">軸體介紹</h3></div><p>四種軸體，各司其位。</p></div>
