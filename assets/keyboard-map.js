@@ -22,7 +22,7 @@
   );
 
   const buttons = [];
-  const hoverLabels = { silver: 'G銀Pro 3.0', white: 'G白Pro 3.0', yellow: 'G黃Pro 3.0', marble: '大理石軸', ice: '冰雪軸 V3 Pro' };
+  const hoverLabels = { silver: 'G銀Pro 3.0', white: 'G白Pro 3.0', yellow: 'G黃Pro 3.0', marble: '大理石軸' };
   for (const row of rows) {
     let x = row.x;
     for (const [name, legend, width = 1, gap = 0, height = 1] of row.keys) {
@@ -82,10 +82,9 @@
   buttons.forEach((key) => { key.dataset.axis = 'marble'; });
   Array.from({length: 12}, (_, index) => `F${index + 1}`).forEach((keyName) => assign(keyName, 'yellow'));
   assign('Shift', 'yellow', 1); // Right Shift
-  assign('Shift', 'ice', 1); // Easter egg: Ice Snow V3 Pro
   assign('Enter', 'yellow', 0); // Main typing-area Enter
   assign('Esc', 'yellow');
-  assign('Tab', 'yellow');
+  assign('Tab', 'marble');
   assign('Caps', 'yellow');
   ['Win', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
   assign('Alt', 'yellow', 1); // Right Alt
