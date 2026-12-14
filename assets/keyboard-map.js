@@ -3,16 +3,16 @@
   const tooltip = document.querySelector('.key-hover-label');
   if (!face || !tooltip) return;
 
-  // Compact ANSI 75% layout for the Logitech G316 X 75.
+  // Logitech Alto Keys K98M layout.
   const rows = [
-    { y: 0, x: 0, keys: [['Esc','Esc'], ['F1','F1',1,.5], ['F2','F2'], ['F3','F3'], ['F4','F4'], ['F5','F5',1,.25], ['F6','F6'], ['F7','F7'], ['F8','F8'], ['F9','F9',1,.25], ['F10','F10'], ['F11','F11'], ['F12','F12']] },
-    { y: 1.25, x: 0, keys: [['~','~\n`'], ['1','!\n1'], ['2','@\n2'], ['3','#\n3'], ['4','$\n4'], ['5','%\n5'], ['6','^\n6'], ['7','&\n7'], ['8','*\n8'], ['9','(\n9'], ['0',')\n0'], ['-','_\n-'], ['=','+\n='], ['Backspace','Backspace',2], ['PrtSc','PrtSc',1,1]] },
-    { y: 2.25, x: 0, keys: [['Tab','TAB',1.5], ['Q','Q'], ['W','W'], ['E','E'], ['R','R'], ['T','T'], ['Y','Y'], ['U','U'], ['I','I'], ['O','O'], ['P','P'], ['[','{\n['], [']','}\n]'], ['\\','|\n\\',1.5], ['Del','Del',1,1]] },
-    { y: 3.25, x: 0, keys: [['Caps','CAPS',1.75], ['A','A'], ['S','S'], ['D','D'], ['F','F'], ['G','G'], ['H','H'], ['J','J'], ['K','K'], ['L','L'], [';',':\n;'], ["'",'"\n\''], ['Enter','Enter',2.25], ['PgUp','PgUp',1,1]] },
-    { y: 4.25, x: 0, keys: [['Shift','SHIFT',2.25], ['Z','Z'], ['X','X'], ['C','C'], ['V','V'], ['B','B'], ['N','N'], ['M','M'], [',','<\n,'], ['.','>\n.'], ['/','?\n/'], ['Shift','SHIFT',1.75], ['PgDn','PgDn',1,2]] },
-    { y: 4.58, x: 14.25, keys: [['↑','↑']] },
-    { y: 5.25, x: 0, keys: [['Ctrl','CTRL',1.25], ['Win','Win',1.25], ['Alt','Alt',1.25], ['Space','',6.25], ['Alt','ALT'], ['Fn','FN'], ['Ctrl','CTRL']] },
-    { y: 5.58, x: 13.25, keys: [['←','←'], ['↓','↓'], ['→','→']] }
+    { y: 0, x: 0, keys: [['Esc','esc'], ['F1','F1',1,.5], ['F2','F2'], ['F3','F3'], ['F4','F4'], ['F5','F5',1,.5], ['F6','F6'], ['F7','F7'], ['F8','F8'], ['F9','F9',1,.5], ['F10','F10'], ['F11','F11'], ['F12','F12'], ['Del','del',1,1], ['End','end'], ['PgUp','pg▲'], ['PgDn','pg▼']] },
+    { y: 1.25, x: 0, keys: [['~','~'], ['1','1'], ['2','2'], ['3','3'], ['4','4'], ['5','5'], ['6','6'], ['7','7'], ['8','8'], ['9','9'], ['0','0'], ['-','-'], ['=','='], ['Backspace','←',2], ['NumLock','num',1,.5], ['NumpadDivide','/'], ['NumpadMultiply','*'], ['NumpadMinus','-']] },
+    { y: 2.25, x: 0, keys: [['Tab','tab',1.5], ['Q','Q'], ['W','W'], ['E','E'], ['R','R'], ['T','T'], ['Y','Y'], ['U','U'], ['I','I'], ['O','O'], ['P','P'], ['[','['], [']',']'], ['\\','\\',1.5], ['Numpad7','7',1,.5], ['Numpad8','8'], ['Numpad9','9'], ['NumpadPlus','+',1,0,2]] },
+    { y: 3.25, x: 0, keys: [['Caps','caps',1.75], ['A','A'], ['S','S'], ['D','D'], ['F','F'], ['G','G'], ['H','H'], ['J','J'], ['K','K'], ['L','L'], [';',';'], ["'","'"], ['Enter','↵',2.25], ['Numpad4','4',1,.5], ['Numpad5','5'], ['Numpad6','6']] },
+    { y: 4.25, x: 0, keys: [['Shift','shift',2.25], ['Z','Z'], ['X','X'], ['C','C'], ['V','V'], ['B','B'], ['N','N'], ['M','M'], [',',','], ['.','.'], ['/','/'], ['Shift','shift',1.75], ['Numpad1','1',1,1.5], ['Numpad2','2'], ['Numpad3','3'], ['NumpadEnter','↵',1,0,2]] },
+    { y: 4.5, x: 0, keys: [['↑','↑',1,14.25]] },
+    { y: 5.25, x: 0, keys: [['Ctrl','ctrl',1.25], ['Win','start',1.25], ['Alt','alt',1.25], ['Space','',6.25], ['Alt','alt'], ['Fn','fn'], ['Ctrl','ctrl'], ['Numpad0','0',1,3.5], ['NumpadDecimal','.']] },
+    { y: 5.58, x: 0, keys: [['←','←',1,13.25], ['↓','↓'], ['→','→']] }
   ];
 
   const switchCards = new Map(
@@ -55,13 +55,11 @@
   }
 
   function sizeKeyboard() {
-    const unit = Math.min(50, Math.max(40, window.innerWidth * 0.037));
-    face.style.setProperty('--face-width', `${17.25 * unit}px`);
+    const unit = Math.min(42, Math.max(30, window.innerWidth * 0.026));
+    face.style.setProperty('--face-width', `${19.75 * unit}px`);
     face.style.setProperty('--face-height', `${6.7 * unit}px`);
     face.style.setProperty('--unit', `${unit}px`);
-    face.style.setProperty('--controls-left', `${14.25 * unit}px`);
-    face.style.setProperty('--controls-width', `${2.75 * unit}px`);
-    face.parentElement.style.setProperty('--device-width', `${17.25 * unit + 30}px`);
+    face.parentElement.style.setProperty('--device-width', `${19.75 * unit + 30}px`);
     buttons.forEach((key) => {
       key.style.left = `${Number(key.dataset.layoutX) * unit}px`;
       key.style.top = `${Number(key.dataset.layoutY) * unit}px`;
@@ -81,18 +79,17 @@
   // Most keys keep factory Marble switches; override the keys in the custom groups.
   buttons.forEach((key) => { key.dataset.axis = 'marble'; });
   Array.from({length: 12}, (_, index) => `F${index + 1}`).forEach((keyName) => assign(keyName, 'yellow'));
-  assign('Shift', 'yellow', 1); // Right Shift
-  assign('Enter', 'yellow', 0); // Main typing-area Enter
-  assign('Esc', 'yellow');
-  assign('Tab', 'marble');
-  assign('Caps', 'yellow');
-  ['Win', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
+  ['Caps', 'Win', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
+  assign('Alt', 'yellow', 0); // Left Alt
   assign('Alt', 'yellow', 1); // Right Alt
   assign('Ctrl', 'yellow', 1); // Right Ctrl
-  ['Space', 'Backspace'].forEach((keyName) => assign(keyName, 'silver'));
-  assign('Alt', 'white', 0); // Left Alt
-  assign('Shift', 'white', 0); // Left Shift
+  assign('Shift', 'yellow', 1); // Right Shift
+  assign('Enter', 'white'); // Main typing Enter
+  assign('Tab', 'yellow');
   assign('Ctrl', 'white', 0); // Left Ctrl
+  assign('Backspace', 'white');
+  assign('Shift', 'silver', 0); // Left Shift
+  assign('Space', 'silver');
 
   function placeTooltip(x, y) {
     tooltip.classList.add('is-visible');

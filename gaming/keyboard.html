@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07110f">
-<meta name="description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
-<title>Logitech G316 X 75 鍵盤｜牛奶麻糬</title>
+<meta name="description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤與軸體配置紀錄。">
+<title>Logitech Alto Keys K98M 鍵盤｜牛奶麻糬</title>
 <link rel="icon" type="image/png" sizes="512x512" href="../images/icon.png">
 <link rel="apple-touch-icon" href="../images/icon.png">
 <link rel="stylesheet" href="../assets/style.css">
@@ -24,42 +24,29 @@
 .key[data-axis="yellow"]{--keycap:#E5BD45}.key[data-axis="silver"]{--keycap:#B9C6D3}.key[data-axis="white"]{--keycap:#F2F0E8}.key[data-axis="marble"]{--keycap:#D9CEC0}
 .key[data-axis]{background:var(--keycap);border-color:color-mix(in srgb,var(--keycap),#fff 20%);color:var(--key-text,#122019)}
 .key-main-legend{font-size:1em}.key-sub-legend{font-size:.7em;opacity:.78;margin-top:3px}
-.board-controls{position:absolute;left:var(--controls-left);top:0;width:var(--controls-width);height:var(--unit);display:flex;align-items:center;justify-content:space-around;padding:4px 6px;border:1px solid #473e3a;border-radius:7px;background:#302c2b;color:#f1e7dc}
-.matrix-screen{width:36px;height:29px;display:grid;grid-template-columns:repeat(8,2px);grid-template-rows:repeat(5,2px);gap:2px;align-content:center;justify-content:center;border:1px solid #62594f;border-radius:3px;background:#211f1e;box-shadow:inset 0 0 9px #c5a0f533}
-.matrix-screen i{width:2px;height:2px;background:#c5a0f5;box-shadow:0 0 3px #c5a0f5}
-.control-icons{display:grid;gap:4px;font:10px/1 ui-monospace,monospace;text-align:center}
-.knob{width:27px;height:27px;border:3px solid #8f789f;border-radius:50%;background:repeating-conic-gradient(#c5a0f5 0 5deg,#473c4c 5deg 11deg);box-shadow:0 0 10px #9181a766}
 .key-hover-label{position:fixed;left:0;top:0;z-index:60;max-width:220px;padding:9px 12px;border:1px solid var(--tip-accent,#9181a7);border-radius:8px;background:#fffdf9;color:#594c5f;box-shadow:0 7px 24px #352b2522,0 0 12px color-mix(in srgb,var(--tip-accent,#9181a7),transparent 72%);font:800 12px/1.3 ui-monospace,monospace;letter-spacing:.03em;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;white-space:nowrap}
 .key-hover-label.is-visible{opacity:1;transform:translateY(0)}
 .switch-card.is-active{border-color:var(--switch-color);box-shadow:0 0 0 1px var(--switch-color),0 0 22px color-mix(in srgb,var(--switch-color),transparent 72%)}
 .switch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-section[aria-labelledby="switches-title"]{margin-bottom:32px}
 .switch-card{position:relative;min-width:0;padding:20px 21px 19px;border:1px solid var(--line);border-radius:18px;background:var(--paper);overflow:hidden}
 .switch-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--switch-color,#c98a52)}
 .switch-maker{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:9px;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
 .switch-index{font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:0;color:#a89785}
 .switch-card h3{margin:0 0 8px;font-size:20px;line-height:1.35;letter-spacing:-.02em}
 .switch-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
-.keycap-profile{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:24px;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#f3f0ed,#fffdf9 65%);margin-bottom:32px}
-.keycap-story .eyebrow{margin-bottom:9px}.keycap-story h4{margin:0 0 10px;font-size:25px;letter-spacing:-.03em}.keycap-story p{max-width:620px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}
-.keycap-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0}
-.keycap-spec{padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#fffdf9}
-.keycap-spec dt{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.keycap-spec dd{margin:4px 0 0;font-size:13px;font-weight:700;line-height:1.5}
-.content-panel[aria-labelledby="pairing-title"] p + p{margin-top:14px}
 @media(max-width:780px){.keyboard-workbench{margin:0}.keyboard-art{padding:12px}.switch-grid{grid-template-columns:1fr;gap:10px}.switch-card{padding:17px 18px}.switch-card h3{font-size:19px}}
-@media(max-width:680px){.keycap-profile{grid-template-columns:1fr;gap:17px;padding:19px}.keycap-specs{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.key{transition:none}}
 </style>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Logitech G316 X 75 鍵盤｜牛奶麻糬">
-<meta property="og:description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
+<meta property="og:title" content="Logitech Alto Keys K98M 鍵盤｜牛奶麻糬">
+<meta property="og:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤與軸體配置紀錄。">
 <meta property="og:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="牛奶麻糬個人網站首頁，包含美食、機車與遊戲分類">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Logitech G316 X 75 鍵盤｜牛奶麻糬">
-<meta name="twitter:description" content="牛奶麻糬的 Logitech G316 X 75、Mintcaps 白神燈程序版鍵帽與軸體配置紀錄。">
+<meta name="twitter:title" content="Logitech Alto Keys K98M 鍵盤｜牛奶麻糬">
+<meta name="twitter:description" content="牛奶麻糬的 Logitech Alto Keys K98M 鍵盤與軸體配置紀錄。">
 <meta name="twitter:image" content="https://m0chi-fuwa.github.io/images/og-home.png">
 </head>
 <body>
@@ -83,32 +70,17 @@ section[aria-labelledby="switches-title"]{margin-bottom:32px}
   <nav class="breadcrumb" aria-label="目前位置"><a href="games.html">遊戲與配備</a><span aria-hidden="true">›</span><span aria-current="page">鍵盤軸體</span></nav>
   <div class="topline"><span class="eyebrow">MILK MOCHI'S LITTLE WORLD</span><span class="top-tag">KEYBOARD NOTES</span></div>
   <section class="keyboard-intro">
-    <div class="keyboard-copy"><div class="page-label">LOGITECH G316 X 75 · SWITCH NOTES</div><h2>同一把鍵盤，<br>四種手感風景。</h2><p>依照目前的改裝配置標示每顆按鍵；移到鍵盤上即可查看目前使用的軸體。</p></div>
-    <div class="keyboard-art"><div class="keyboard-workbench"><div class="keyboard-device" aria-label="Logitech G316 X 75 75% 配列互動示意"><div class="keyboard-face" aria-label="Logitech G316 X 75 互動鍵盤配置"><div class="board-controls" aria-label="點陣 LED 顯示器與控制旋鈕"><div class="matrix-screen"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="control-icons"><span>VOL</span><span>LED</span></div><div class="knob"></div></div></div></div></div></div><div class="key-hover-label" role="status" aria-live="polite"></div>
-  </section>
-  <section class="keycap-profile" aria-labelledby="keycap-title">
-    <div class="keycap-story"><div class="eyebrow">KEYCAP NOTES</div><h4 id="keycap-title">白神燈程序版</h4><p><strong>Mintcaps 白神燈程序版</strong> 鍵帽上帶有 Win98 圖案，採 Cherry 高度與 PBT+PC 材質，為鍵盤增添復古又帶點數位感的視覺風格。</p></div>
-    <dl class="keycap-specs">
-      <div class="keycap-spec"><dt>品牌</dt><dd>Mintcaps</dd></div>
-      <div class="keycap-spec"><dt>版本</dt><dd>程序版・Win98 圖案</dd></div>
-      <div class="keycap-spec"><dt>高度</dt><dd>Cherry 高度</dd></div>
-      <div class="keycap-spec"><dt>材質</dt><dd>PBT+PC</dd></div>
-    </dl>
+    <div class="keyboard-copy"><div class="page-label">LOGITECH ALTO KEYS K98M · SWITCH NOTES</div><h2>同一把鍵盤，<br>四種手感風景。</h2><p>依照目前的改裝配置標示每顆按鍵；移到鍵盤上即可查看目前使用的軸體。</p></div>
+    <div class="keyboard-art"><div class="keyboard-workbench"><div class="keyboard-device" aria-label="Logitech Alto Keys K98M 配列互動示意"><div class="keyboard-face" aria-label="Logitech Alto Keys K98M 互動鍵盤配置"></div></div></div></div><div class="key-hover-label" role="status" aria-live="polite"></div>
   </section>
   <section aria-labelledby="switches-title"><div class="section-head"><div><div class="eyebrow">FOUR SWITCHES, FOUR IMPRESSIONS</div><h3 id="switches-title">軸體介紹</h3></div><p>四種軸體，各司其位。</p></div>
     <div class="switch-grid">
       <article class="switch-card" data-axis-card="silver" style="--switch-color:#B9C6D3"><div class="switch-maker"><span>Gateron</span><span class="switch-index">01</span></div><h3>G銀Pro 3.0</h3><p><strong>佳達隆 G 銀 Pro 3.0</strong> 是一款主打<strong>快速觸發</strong>與<strong>滑順手感</strong>的線性機械鍵盤軸體，具有 <strong>1.2±0.3mm 短觸發行程</strong>、<strong>45g 觸發力道</strong>與 <strong>50g 觸底力道</strong>（搭配 22mm 雙段彈簧），並採用強化針腳與聚光導光設計。</p></article>
-      <article class="switch-card" data-axis-card="white" style="--switch-color:#E7E2D5"><div class="switch-maker"><span>Gateron</span><span class="switch-index">02</span></div><h3>G白Pro 3.0</h3><p><strong>佳達隆 G 白 Pro 3.0（拾光白）</strong> 是一款主打<strong>極致輕盈</strong>與<strong>省力滑順</strong>的線性機械鍵盤軸體，具有 <strong>2.0±0.6mm 標準觸發行程</strong>、<strong>38g 輕量化觸發力道</strong>與 <strong>45g 觸底力道</strong>（搭配 20mm 雙段彈簧），並採用強化針腳與聚光導光設計。</p></article>
+      <article class="switch-card" data-axis-card="white" style="--switch-color:#F2F0E8"><div class="switch-maker"><span>Gateron</span><span class="switch-index">02</span></div><h3>G白Pro 3.0</h3><p><strong>佳達隆 G 白 Pro 3.0（拾光白）</strong>是一款主打<strong>極致輕盈</strong>與<strong>省力滑順</strong>的線性機械鍵盤軸體，具有 <strong>2.0±0.6mm 標準觸發行程</strong>、<strong>38g 觸發力道</strong>與 <strong>45g 觸底力道</strong>（搭配 20mm 雙段彈簧），並採用強化針腳與聚光導光設計。</p></article>
       <article class="switch-card" data-axis-card="yellow" style="--switch-color:#E5BD45"><div class="switch-maker"><span>Gateron</span><span class="switch-index">03</span></div><h3>G黃Pro 3.0</h3><p><strong>佳達隆 G 黃 Pro 3.0</strong> 是一款主打<strong>紮實穩定</strong>與<strong>均衡滑順</strong>的線性機械鍵盤軸體，具有 <strong>2.0±0.6mm 標準觸發行程</strong>、<strong>50g 觸發力道</strong>與 <strong>67g 觸底力道</strong>（搭配 15.4mm 單段彈簧），並採用強化針腳與聚光導光設計。</p></article>
       <article class="switch-card" data-axis-card="marble" style="--switch-color:#D9CEC0"><div class="switch-maker"><span>Logitech</span><span class="switch-index">04</span></div><h3>大理石軸</h3><p><strong>羅技 大理石軸</strong> 據說是凱華代工，滑順度與客製化軸相比稍差，但軸心穩定度不錯，以量產鍵盤來說算是水準不錯的軸體。雖然沒有導光柱，但由於灰白色搭配加上大開口，導光效果不算差。</p></article>
       
     </div>
-  </section>
-  <section class="content-panel" aria-labelledby="pairing-title">
-    <div class="eyebrow">MY SWITCH SETUP</div>
-    <h3 id="pairing-title">為什麼這樣搭配</h3>
-    <p>大鍵原本的聲音比較細碎，因此換上黃軸及銀軸，讓敲擊聲聽起來更集中。部分鍵帽正刻文字較多，但原廠軸只能照亮上半部，改用透明上蓋的軸體，也讓燈光能更完整地透出。</p>
-    <p>軸體則依照按鍵的使用方式來選擇：<br>底排中使用頻率較低的按鍵及 F1～F12、Enter、Caps Lock 通常單獨發力敲擊，黃軸較大的觸發力道可降低誤觸機會。右 Shift 也使用 G 黃 Pro 3.0，Tab 則沿用原廠大理石軸。空白鍵和 Backspace 常需要連續點按或快速觸發，使用觸發及回彈都更快的銀軸。左 Shift 和左 Ctrl 常由小拇指操作，左 Alt 也常與其他按鍵搭配使用，因此這幾顆改用較省力的白軸，減輕連續按壓的負擔。</p>
   </section>
   <footer class="footer"><span>© 牛奶麻糬</span><span>Made with a little warmth ♡</span></footer>
 </main></div>
