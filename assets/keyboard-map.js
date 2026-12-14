@@ -78,9 +78,9 @@
 
   // Most keys keep factory Marble switches; override the keys in the custom groups.
   buttons.forEach((key) => { key.dataset.axis = 'marble'; });
-  Array.from({length: 12}, (_, index) => `F${index + 1}`).forEach((keyName) => assign(keyName, 'yellow'));
+  ['Esc', 'Del', 'End', 'PgUp', 'PgDn', 'NumLock', 'NumpadDivide', 'NumpadMultiply', 'NumpadMinus'].forEach((keyName) => assign(keyName, 'yellow'));
   ['Caps', 'Win', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
-  // Left Alt remains factory Marble.
+  assign('Alt', 'yellow', 0); // Left Alt
   assign('Alt', 'yellow', 1); // Right Alt
   assign('Ctrl', 'yellow', 1); // Right Ctrl
   assign('Shift', 'yellow', 1); // Right Shift
