@@ -80,16 +80,18 @@
   buttons.forEach((key) => { key.dataset.axis = 'marble'; });
   Array.from({length: 12}, (_, index) => `F${index + 1}`).forEach((keyName) => assign(keyName, 'yellow'));
   ['Caps', 'Win', 'Fn'].forEach((keyName) => assign(keyName, 'yellow'));
-  assign('Alt', 'yellow', 0); // Left Alt
+  // Left Alt remains factory Marble.
   assign('Alt', 'yellow', 1); // Right Alt
   assign('Ctrl', 'yellow', 1); // Right Ctrl
   assign('Shift', 'yellow', 1); // Right Shift
-  assign('Enter', 'white'); // Main typing Enter
-  assign('Tab', 'yellow');
+  assign('Enter', 'marble'); // Main typing Enter
+  assign('Tab', 'silver');
   assign('Ctrl', 'white', 0); // Left Ctrl
   assign('Backspace', 'white');
-  assign('Shift', 'silver', 0); // Left Shift
+  assign('Shift', 'white', 0); // Left Shift
   assign('Space', 'silver');
+  assign('NumpadPlus', 'yellow');
+  assign('NumpadEnter', 'yellow');
 
   function placeTooltip(x, y) {
     tooltip.classList.add('is-visible');
